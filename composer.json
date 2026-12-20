@@ -53,7 +53,7 @@
 		"jawira/case-converter": "^3.6"
 	},
 	"require-dev": {
-		"composer/installers": "^2.3",
+		"composer/installers": "^2.4",
 		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
 		"phpcompatibility/php-compatibility": "^9.3",
 		"phpstan/extension-installer": "^1.4",
