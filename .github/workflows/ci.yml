@@ -13,7 +13,10 @@ on:
       - "phpcs.xml.dist"
       - "phpstan.neon.dist"
       - "phpunit.xml.dist"
-    types: [ready_for_review, synchronize, opened]
+    types:
+      - ready_for_review
+      - synchronize
+      - opened
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -78,7 +81,15 @@ jobs:
       fail-fast: true
       max-parallel: 3
       matrix:
-        php-version: ["7.4", "8.0", "8.1", "8.2", "8.3", "8.4"]
+        php-version:
+          - "7.4"
+          - "8.0"
+          - "8.1"
+          - "8.2"
+          - "8.3"
+          - "8.4"
+          - "8.5"
+          - "8.6"
         dependencies: [lowest, highest]
 
     steps:
